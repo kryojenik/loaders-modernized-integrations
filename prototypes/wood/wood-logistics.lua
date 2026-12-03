@@ -18,7 +18,7 @@ local loaders = {
     recipe_data = {
       ingredients = {
         {type = "item", name = "wood-underground-belt", amount = 1},
-        {type = "item", name = "inserter", amount = 2},
+        {type = "item", name = "burner-inserter", amount = 2},
         {type = "item", name = "lumber", amount = 2}
       },
     }
