@@ -8,13 +8,15 @@ local cfg = require("__loaders-modernized__.prototypes.settings-cache")
 local loaders = {
   ["wood-"] = {
     stacking = false,
-    filter = false,
     tint = util.color("a47f6de1"),
     prerequisite_techs = {"wood-logistics"},
     underground_name = "wood-underground-belt",
     upgrade_from_tier = "chute-",
     next_upgrade = "mdrn-loader",
     order = "a-wood",
+    energy_type = "void",
+    energy_drain = "0kW",
+    energy_per_item = ".0000001J",
     recipe_data = {
       ingredients = {
         {type = "item", name = "wood-underground-belt", amount = 1},
