@@ -81,6 +81,7 @@ local loaders = {
   },
   ["04"] = {
     name = loader,
+    localised_name = {"entity-name.mdrn-loader-04"},
     underground_name = underground,
     subgroup = "transport-loader-mdrn",
     next_upgrade = "mdrn-loader-05",
