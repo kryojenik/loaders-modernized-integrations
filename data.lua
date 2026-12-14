@@ -1,4 +1,4 @@
-require("prototypes.5dim.5dim_transport")
+require("prototypes.dimensional-engineering.dimensional-engineering-transport")
 require("prototypes.bobs.boblogistics")
 require("prototypes.ev.ev-logistics")
 require("prototypes.iper.iper-belt")

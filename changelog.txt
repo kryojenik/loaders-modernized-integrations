@@ -2,6 +2,8 @@
 Version: 2.1.5
 Date: ????
   Changes:
+    - Updated 5Dim's integration for its rename to Dimensional Engineering (requires dimensional-engineering-transport >= 2.1.2).
+    - Pulled Dimensional Engineering locale strings into the integration mod.
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.4
 Date: 2026-10-31

@@ -13,7 +13,7 @@ do use power.  So keep those power poles handy!
 - Space Exploration
 - Bob's Logistics
 - Pyanodons
-- 5Dim's New Transport
+- Dimensional Engineering Transport
 - Ultimate Belts Space Age
 - Factorio+
 - Periodic Madness

@@ -20,7 +20,7 @@ elseif mods["boblogistics"] and mods["aai-industry"] then
   use_aai.forced_value = false
 end
 
-if mods["5dim_transport"] then
+if mods["dimensional-engineering-transport"] then
   local mut = data.raw["string-setting"]["mdrn-unlock-technology"]
   mut.default_value = "belt"
   mut.allowed_values = { "belt" }

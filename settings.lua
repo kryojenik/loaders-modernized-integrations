@@ -10,7 +10,7 @@ if mods["Krastorio2"] or mods["Krastorio2-spaced-out"] then
   })
 end
 
-if mods["5dim_transport"] then
+if mods["dimensional-engineering-transport"] then
   data:extend({
     {
       type = "string-setting",
